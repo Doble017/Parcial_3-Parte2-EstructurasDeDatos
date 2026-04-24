@@ -1,0 +1,151 @@
+[
+  {
+    "id": "P001",
+    "edad": 75,
+    "antecedentes": ["hipertension"],
+    "dolencia": "dolor toracico",
+    "signosVitales": {
+      "frecuenciaCardiaca": 110,
+      "presionArterial": "150/95",
+      "saturacionOxigeno": 88,
+      "temperatura": 38.5
+    },
+    "nivelDolor": 9,
+    "factoresSociales": ["adulto_mayor"]
+  },
+
+  {
+    "id": "P002",
+    "edad": 40,
+    "antecedentes": [],
+    "dolencia": "fiebre persistente",
+    "signosVitales": {
+      "frecuenciaCardiaca": 95,
+      "presionArterial": "120/80",
+      "saturacionOxigeno": 96,
+      "temperatura": 38.0
+    },
+    "nivelDolor": 6,
+    "factoresSociales": []
+  },
+
+  {
+    "id": "P003",
+    "edad": 25,
+    "antecedentes": [],
+    "dolencia": "dolor leve",
+    "signosVitales": {
+      "frecuenciaCardiaca": 70,
+      "presionArterial": "118/75",
+      "saturacionOxigeno": 98,
+      "temperatura": 36.5
+    },
+    "nivelDolor": 3,
+    "factoresSociales": []
+  },
+
+  {
+    "id": "P004",
+    "edad": 82,
+    "antecedentes": ["diabetes"],
+    "dolencia": "trauma",
+    "signosVitales": {
+      "frecuenciaCardiaca": 120,
+      "presionArterial": "160/100",
+      "saturacionOxigeno": 85,
+      "temperatura": 37.2
+    },
+    "nivelDolor": 8,
+    "factoresSociales": ["adulto_mayor"]
+  },
+
+  {
+    "id": "P005",
+    "edad": 33,
+    "antecedentes": ["asma"],
+    "dolencia": "dificultad respiratoria",
+    "signosVitales": {
+      "frecuenciaCardiaca": 105,
+      "presionArterial": "130/85",
+      "saturacionOxigeno": 89,
+      "temperatura": 37.8
+    },
+    "nivelDolor": 7,
+    "factoresSociales": []
+  },
+
+  {
+    "id": "P006",
+    "edad": 19,
+    "antecedentes": [],
+    "dolencia": "accidente",
+    "signosVitales": {
+      "frecuenciaCardiaca": 115,
+      "presionArterial": "125/80",
+      "saturacionOxigeno": 94,
+      "temperatura": 36.9
+    },
+    "nivelDolor": 8,
+    "factoresSociales": ["menor"]
+  },
+
+  {
+    "id": "P007",
+    "edad": 60,
+    "antecedentes": ["hipertension"],
+    "dolencia": "dolor abdominal",
+    "signosVitales": {
+      "frecuenciaCardiaca": 98,
+      "presionArterial": "145/90",
+      "saturacionOxigeno": 95,
+      "temperatura": 37.5
+    },
+    "nivelDolor": 6,
+    "factoresSociales": []
+  },
+
+  {
+    "id": "P008",
+    "edad": 45,
+    "antecedentes": [],
+    "dolencia": "fiebre",
+    "signosVitales": {
+      "frecuenciaCardiaca": 90,
+      "presionArterial": "120/78",
+      "saturacionOxigeno": 97,
+      "temperatura": 38.3
+    },
+    "nivelDolor": 5,
+    "factoresSociales": []
+  },
+
+  {
+    "id": "P009",
+    "edad": 70,
+    "antecedentes": ["diabetes"],
+    "dolencia": "dolor toracico",
+    "signosVitales": {
+      "frecuenciaCardiaca": 112,
+      "presionArterial": "150/92",
+      "saturacionOxigeno": 90,
+      "temperatura": 37.9
+    },
+    "nivelDolor": 9,
+    "factoresSociales": ["adulto_mayor"]
+  },
+
+  {
+    "id": "P010",
+    "edad": 28,
+    "antecedentes": [],
+    "dolencia": "dolor leve",
+    "signosVitales": {
+      "frecuenciaCardiaca": 72,
+      "presionArterial": "118/76",
+      "saturacionOxigeno": 99,
+      "temperatura": 36.6
+    },
+    "nivelDolor": 2,
+    "factoresSociales": []
+  }
+]
