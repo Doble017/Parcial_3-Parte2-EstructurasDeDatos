@@ -161,7 +161,8 @@ public class AtencionService {
 
         pacientesAtendidos.add(paciente);
 
-        System.out.println("Atendiendo paciente: " + paciente.getId() + " | Prioridad: " + paciente.getPrioridad());
+        System.out.println("Atendiendo paciente: " + paciente.getId() + " | Prioridad: " + paciente.getPrioridad() + " | Hora llegada: " +
+                paciente.getHoraLlegada() + " | Hora atención: " + paciente.getHoraAtencion() + " | Tiempo espera: " + paciente.calcularTiempoEspera() + " min");
 
 
 
@@ -187,7 +188,7 @@ public class AtencionService {
 
         //SIMULACIÓN DE TIEMPO
         try {
-            int tiempoAtencion = 2000 + (int)(Math.random() * 3000);
+            int tiempoAtencion = 30000 + (int)(Math.random() * 30000);
 
             Thread.sleep(tiempoAtencion);
 

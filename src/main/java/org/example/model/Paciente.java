@@ -228,7 +228,7 @@ public class Paciente {
             return -1;
         }
 
-        return java.time.Duration.between(horaLlegada, horaAtencion).toSeconds();
+        return java.time.Duration.between(horaLlegada, horaAtencion).toMinutes();
     }
 
     //Representación textual del paciente.

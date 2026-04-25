@@ -1,16 +1,16 @@
 ===== REPORTE FINAL =====
 
-Pacientes prioridad ALTA: 6
-Pacientes prioridad MEDIA: 4
+Pacientes prioridad ALTA: 10
+Pacientes prioridad MEDIA: 5
 Pacientes prioridad BAJA: 2
 
-Paciente con mayor espera: P010
-Tiempo máximo de espera: 39 segundos
-Tiempo promedio de espera: 17 segundos
+Paciente con mayor espera: P005
+Tiempo máximo de espera: 956 segundos
+Tiempo promedio de espera: 311 segundos
 
 Distribución:
-ALTA  | ****** (6)
-MEDIA | **** (4)
+ALTA  | ********** (10)
+MEDIA | ***** (5)
 BAJA  | ** (2)
 
 ===== FIN DEL REPORTE =====
